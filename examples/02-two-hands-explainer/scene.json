@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 210 },
+  "style": { "pack": "riso-duo" },
+  "brand": { "endCard": true, "name": "The Lightbulb Moment", "logoText": "Short #02" },
+  "stage": {
+    "backdrop": { "type": "flat", "color": "#f7f3ea", "paperGrain": 0.2 },
+    "layers": [
+      { "id": "accent", "parallax": 0.05, "elements": [
+        { "type": "circle", "x": 0.86, "y": 0.22, "w": 0.09, "color": "#f2c94c" },
+        { "type": "circle", "x": 0.78, "y": 0.14, "w": 0.045, "color": "#e05d38" }
+      ]},
+      { "id": "furniture", "parallax": 0.5, "elements": [
+        { "type": "slab", "x": 0.5, "y": 0.88, "w": 0.70, "h": 0.035, "color": "#e9e2cf" }
+      ]}
+    ],
+    "lanes": [
+      { "id": "far", "baselineY": 0.78, "scale": 0.84 },
+      { "id": "near", "baselineY": 0.88, "scale": 1.0 }
+    ]
+  },
+  "characters": [
+    { "id": "teacher", "rig": "stickman", "lane": "far", "x": 0.28, "facing": 1, "heightFrac": 0.54 },
+    { "id": "student", "rig": "stickman", "lane": "near", "x": 0.54, "facing": -1, "heightFrac": 0.56 }
+  ],
+  "actions": [
+    { "char": "teacher", "action": "point", "from": 0, "to": 58, "view": "threeQuarter" },
+    { "char": "teacher", "action": "think", "from": 58, "to": 116, "view": "side" },
+    { "char": "teacher", "action": "wave", "from": 116, "to": 186, "view": "front" },
+    { "char": "student", "action": "look", "from": 0, "to": 52, "view": "threeQuarter" },
+    { "char": "student", "action": "jump", "from": 52, "to": 94, "view": "front" },
+    { "char": "student", "action": "walk", "from": 94, "to": 122, "toX": 0.74, "view": "side", "facing": 1 },
+    { "char": "student", "action": "sit", "from": 122, "to": 186, "view": "side", "facing": -1 }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 58, "move": "pushIn", "amount": 0.14, "motivation": "ease into the lesson" },
+      { "from": 58, "to": 122, "move": "pushIn", "amount": 0.18, "motivation": "close-up as student gets the idea" },
+      { "from": 122, "to": 186, "move": "pullOut", "amount": 0.12, "motivation": "widen back to show both seated and waving" },
+      { "from": 186, "to": 210, "move": "static", "motivation": "hold for end card" }
+    ]
+  },
+  "titles": [
+    { "text": "Watch closely.", "from": 4, "to": 52, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": [
+    { "id": "bench", "type": "sign", "lane": "near", "x": 0.74, "w": 0.14, "h": 0.122, "color": "#f2c94c" }
+  ]
+}

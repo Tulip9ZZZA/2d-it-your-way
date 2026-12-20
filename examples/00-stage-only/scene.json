@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 48 },
+  "style": { "pack": "stock-ink" },
+  "brand": { "endCard": true, "name": "2D It Your Way" },
+  "stage": {
+    "backdrop": { "type": "gradient", "top": "#efe9dc", "bottom": "#f4efe6", "paperGrain": 0.12 },
+    "layers": [
+      { "id": "sky", "parallax": 0.1, "elements": [
+        { "type": "circle", "x": 0.78, "y": 0.2, "w": 0.1, "color": "#e05d38" }
+      ]},
+      { "id": "hills", "parallax": 0.4, "elements": [
+        { "type": "hill", "x": 0.3, "y": 0.82, "w": 0.7, "h": 0.1, "color": "#ddd5c2" },
+        { "type": "hill", "x": 0.85, "y": 0.82, "w": 0.5, "h": 0.14, "color": "#d3c9b2" }
+      ]},
+      { "id": "ground", "parallax": 1.0, "elements": [
+        { "type": "slab", "x": 0.72, "y": 0.87, "w": 0.18, "h": 0.05, "color": "#e8e2d5" }
+      ]}
+    ],
+    "lanes": [
+      { "id": "far", "baselineY": 0.62, "scale": 0.7 },
+      { "id": "near", "baselineY": 0.82, "scale": 1.0 }
+    ]
+  },
+  "characters": [],
+  "actions": [],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 24, "move": "pan", "amount": 0.06, "easing": "smoothInOut", "motivation": "settle the eye into the scene" },
+      { "from": 24, "to": 48, "move": "pushIn", "amount": 0.12, "easing": "steepOut", "motivation": "lean toward the hills before the cut" }
+    ]
+  },
+  "titles": [
+    { "text": "Morning light over the hills.", "from": 4, "to": 40, "pos": "lower-third", "size": "h2" }
+  ],
+  "props": []
+}

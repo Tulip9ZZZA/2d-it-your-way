@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "film": { "width": 640, "height": 360, "fps": 24, "step": 2, "durationFrames": 40 },
+  "style": { "pack": "stock-ink" },
+  "brand": { "endCard": true, "name": "mini" },
+  "stage": {
+    "backdrop": { "type": "gradient", "top": "#efe9dc", "bottom": "#f4efe6", "paperGrain": 0.1 },
+    "layers": [
+      { "id": "sky", "parallax": 0.15, "elements": [ { "type": "circle", "x": 0.75, "y": 0.22, "w": 0.09, "color": "#e05d38" } ] },
+      { "id": "ground", "parallax": 1.0, "elements": [ { "type": "slab", "x": 0.6, "y": 0.9, "w": 0.2, "h": 0.06, "color": "#e8e2d5" } ] }
+    ],
+    "lanes": [ { "id": "near", "baselineY": 0.8, "scale": 1 } ]
+  },
+  "characters": [],
+  "actions": [],
+  "camera": { "shots": [ { "from": 0, "to": 20, "move": "pan", "amount": 0.05 }, { "from": 20, "to": 40, "move": "pushIn", "amount": 0.15 } ] },
+  "titles": [ { "text": "Determinism", "from": 0, "to": 36, "pos": "lower-third", "size": "h2" } ],
+  "props": []
+}

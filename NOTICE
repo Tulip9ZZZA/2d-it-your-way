@@ -1,0 +1,43 @@
+NOTICE
+======
+
+2D It Your Way - a pure-2D, agent-driven video framework
+Copyright 2026 Sulaiman
+
+This product includes software developed as an original work, licensed under
+the Apache License, Version 2.0. Documentation, presets, the stock turnaround
+sheet (`presets/characters/stickman-base/turnaround-sheet.svg`), and the brand
+kit (`assets/brand/`) are licensed under CC-BY-4.0.
+
+CRAFT CREDIT
+------------
+The craft discipline of this project (shot grammar as enforceable rules,
+grounding discipline, deslop decontamination) is adapted from ideas studied
+in the following permissively-licensed projects. Ideas were re-expressed in
+our own words and code; no brand assets, mascots, or copy were copied.
+
+- anidoodle (Apache-2.0), Copyright 2026 Alex Greenshpun
+  https://github.com/alexgreensh/anidoodle - craft checks as code, NOTICE form
+- sickfiber-cinema-2d (MIT), Copyright (c) 2026 SickFiber
+  - deterministic Canvas2D film contract, on-twos timing, S1-S15 deslop
+  registry concept, contact-sheet QA, steep film easing
+- rea (MIT), Copyright (c) 2026 morluto - packaging discipline
+- gstack (MIT), Copyright (c) 2026 Garry Tan - docs-drift CI tests
+
+Study-only references (NO license file found; ideas only, nothing copied):
+- 2d-character-viewpoint-director (view yaw conventions, no-front-fallback,
+  per-shot view manifest)
+- cinema-directing-camera-kit (camera-move/emotion table, camera-smooth-on-twos)
+
+FONT
+----
+Inter (SIL Open Font License 1.1) - assets/fonts/Inter-400.ttf and
+Inter-700.ttf (also Inter-Regular.ttf / Inter-Bold.ttf).
+Full license text included in assets/fonts/OFL.txt.
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter).
+
+RUNTIME DEPENDENCIES
+--------------------
+@napi-rs/canvas (MIT) - Skia-based 2D canvas for Node.
+Remotion is NOT a dependency and is never bundled; a user-installed Remotion
+adapter remains optional and license-checked.

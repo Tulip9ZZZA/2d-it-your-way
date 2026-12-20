@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 150 },
+  "style": { "pack": "stock-ink" },
+  "brand": { "endCard": true, "name": "Morning Walk", "logoText": "Made with 2D It Your Way" },
+  "stage": {
+    "backdrop": { "type": "gradient", "top": "#efe9dc", "bottom": "#f4efe6", "paperGrain": 0.12 },
+    "layers": [
+      { "id": "sky", "parallax": 0.08, "elements": [
+        { "type": "circle", "x": 0.68, "y": 0.22, "w": 0.075, "color": "#e05d38" }
+      ]},
+      { "id": "hills", "parallax": 0.35, "elements": [
+        { "type": "hill", "x": 0.25, "y": 0.86, "w": 0.75, "h": 0.10, "color": "#ddd5c2" },
+        { "type": "hill", "x": 0.90, "y": 0.86, "w": 0.55, "h": 0.14, "color": "#d3c9b2" }
+      ]}
+    ],
+    "lanes": [ { "id": "near", "baselineY": 0.86, "scale": 1.0 } ]
+  },
+  "characters": [
+    { "id": "hero", "rig": "stickman", "lane": "near", "x": 0.18, "facing": 1, "heightFrac": 0.56 }
+  ],
+  "actions": [
+    { "char": "hero", "action": "walk", "from": 0, "to": 58, "toX": 0.52, "view": "side" },
+    { "char": "hero", "action": "wave", "from": 58, "to": 106, "view": "front" },
+    { "char": "hero", "action": "point", "from": 106, "to": 134, "view": "threeQuarter" }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 58, "move": "truck", "focusChar": "hero", "motivation": "follow the walk-in" },
+      { "from": 58, "to": 110, "move": "pushIn", "amount": 0.42, "focusChar": "hero", "motivation": "close-up for the greeting" },
+      { "from": 110, "to": 150, "move": "handheld", "amount": 0.22, "motivation": "hold gentle life into the end card" }
+    ]
+  },
+  "titles": [
+    { "text": "Good morning.", "from": 62, "to": 118, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": [
+    { "id": "sign", "type": "sign", "lane": "near", "x": 0.78, "w": 0.14, "h": 0.10, "color": "#e8e2d5" }
+  ]
+}

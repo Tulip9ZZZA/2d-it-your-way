@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 144 },
+  "style": { "pack": "riso-duo" },
+  "brand": { "endCard": true, "name": "Studio Bot", "logoText": "Short #05" },
+  "stage": {
+    "backdrop": { "type": "flat", "color": "#f7f3ea", "paperGrain": 0.18 },
+    "layers": [
+      { "id": "backdrop-shapes", "parallax": 0.15, "elements": [
+        { "type": "circle", "x": 0.82, "y": 0.22, "w": 0.09, "color": "#f2c94c" },
+        { "type": "hill", "x": 0.35, "y": 0.86, "w": 0.85, "h": 0.12, "color": "#e9e2cf" }
+      ]}
+    ],
+    "lanes": [ { "id": "floor", "baselineY": 0.86, "scale": 1.0 } ]
+  },
+  "characters": [
+    {
+      "id": "bot",
+      "rig": "custom",
+      "lane": "floor",
+      "x": 0.22,
+      "facing": 1,
+      "heightFrac": 0.54,
+      "customRig": {
+        "height": 220,
+        "shadowWidthFrac": 0.12,
+        "parts": [
+          { "type": "rect", "part": "legL", "x": -18, "y": 24, "w": 16, "h": 48, "fill": "#274060", "stroke": "#171513", "strokeWidth": 3.5 },
+          { "type": "rect", "part": "legR", "x": 18, "y": 24, "w": 16, "h": 48, "fill": "#274060", "stroke": "#171513", "strokeWidth": 3.5 },
+          { "type": "rect", "part": "armL", "x": -48, "y": 102, "w": 16, "h": 54, "fill": "#e05d38", "stroke": "#171513", "strokeWidth": 3.5 },
+          { "type": "rect", "part": "torso", "x": 0, "y": 96, "w": 78, "h": 92, "fill": "#3a7ca5", "stroke": "#171513", "strokeWidth": 4 },
+          { "type": "rect", "part": "torso", "x": 0, "y": 98, "w": 46, "h": 28, "fill": "#f2c94c", "stroke": "#171513", "strokeWidth": 2.8 },
+          { "type": "rect", "part": "head", "x": 0, "y": 172, "w": 66, "h": 50, "fill": "#f7f3ea", "stroke": "#171513", "strokeWidth": 4 },
+          { "type": "rect", "part": "head", "x": 6, "y": 174, "w": 42, "h": 20, "fill": "#171513", "stroke": "#171513", "strokeWidth": 2 },
+          { "type": "circle", "part": "head", "x": -4, "y": 174, "r": 4.5, "fill": "#f2c94c", "strokeWidth": 0 },
+          { "type": "circle", "part": "head", "x": 16, "y": 174, "r": 4.5, "fill": "#f2c94c", "strokeWidth": 0 },
+          { "type": "rect", "part": "head", "x": 0, "y": 206, "w": 6, "h": 18, "fill": "#171513", "strokeWidth": 0 },
+          { "type": "circle", "part": "head", "x": 0, "y": 218, "r": 7, "fill": "#e05d38", "stroke": "#171513", "strokeWidth": 2.5 },
+          { "type": "rect", "part": "armR", "x": 48, "y": 102, "w": 16, "h": 54, "fill": "#e05d38", "stroke": "#171513", "strokeWidth": 3.5 }
+        ]
+      }
+    }
+  ],
+  "actions": [
+    { "char": "bot", "action": "walk", "from": 0, "to": 54, "toX": 0.50 },
+    { "char": "bot", "action": "wave", "from": 54, "to": 94 },
+    { "char": "bot", "action": "jump", "from": 94, "to": 124 }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 54, "move": "truck", "focusChar": "bot", "motivation": "follow the bot rolling onto stage" },
+      { "from": 54, "to": 100, "move": "pushIn", "amount": 0.22, "focusChar": "bot", "motivation": "frame the greeting" },
+      { "from": 100, "to": 144, "move": "pullOut", "amount": 0.12, "motivation": "give headroom for the victory hop" }
+    ]
+  },
+  "titles": [
+    { "text": "Meet Studio Bot.", "from": 56, "to": 112, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": [
+    { "id": "crate", "type": "sign", "lane": "floor", "x": 0.78, "w": 0.12, "h": 0.11, "color": "#f2c94c" }
+  ]
+}

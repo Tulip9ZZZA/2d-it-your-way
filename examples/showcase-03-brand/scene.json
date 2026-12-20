@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 240 },
+  "style": { "pack": "kestrel-press" },
+  "brand": { "endCard": true, "name": "Kestrel Press", "logoText": "Pip the Paper Fox" },
+  "stage": {
+    "backdrop": { "type": "flat", "color": "#edf2ec", "paperGrain": 0.14 },
+    "layers": [
+      { "id": "sky-mark", "parallax": 0.12, "elements": [
+        { "type": "circle", "x": 0.72, "y": 0.22, "w": 0.09, "color": "#e6b333" }
+      ]},
+      { "id": "far-hills", "parallax": 0.25, "elements": [
+        { "type": "hill", "x": 0.28, "y": 0.86, "w": 0.78, "h": 0.16, "color": "#d6e2d5" },
+        { "type": "hill", "x": 0.82, "y": 0.86, "w": 0.72, "h": 0.12, "color": "#c3d4c2" }
+      ]}
+    ],
+    "lanes": [ { "id": "main", "baselineY": 0.86, "scale": 1.0 } ]
+  },
+  "characters": [
+    {
+      "id": "actor",
+      "rig": "custom",
+      "lane": "main",
+      "x": 0.20,
+      "facing": 1,
+      "yaw": 90,
+      "heightFrac": 0.54,
+      "customRig": {
+        "height": 220,
+        "shadowWidthFrac": 0.13,
+        "parts": [
+          { "type": "rect", "part": "legL", "x": -16, "y": 24, "w": 14, "h": 48, "fill": "#1b3a2d", "stroke": "#1b3a2d", "strokeWidth": 3 },
+          { "type": "rect", "part": "legR", "x": 16, "y": 24, "w": 14, "h": 48, "fill": "#1b3a2d", "stroke": "#1b3a2d", "strokeWidth": 3 },
+          { "type": "rect", "part": "armL", "x": -36, "y": 102, "w": 14, "h": 52, "fill": "#d94e34", "stroke": "#1b3a2d", "strokeWidth": 3.5 },
+          { "type": "rect", "part": "torso", "x": 0, "y": 94, "w": 72, "h": 92, "fill": "#d94e34", "stroke": "#1b3a2d", "strokeWidth": 4 },
+          { "type": "rect", "part": "torso", "x": 0, "y": 96, "w": 40, "h": 58, "fill": "#f8f4ea", "stroke": "#1b3a2d", "strokeWidth": 2.5 },
+          { "type": "rect", "part": "torso", "x": 0, "y": 134, "w": 76, "h": 14, "fill": "#e6b333", "stroke": "#1b3a2d", "strokeWidth": 2.8 },
+          { "type": "rect", "part": "head", "x": -22, "y": 204, "w": 18, "h": 28, "fill": "#d94e34", "stroke": "#1b3a2d", "strokeWidth": 3.5 },
+          { "type": "rect", "part": "head", "x": 22, "y": 204, "w": 18, "h": 28, "fill": "#d94e34", "stroke": "#1b3a2d", "strokeWidth": 3.5 },
+          { "type": "rect", "part": "head", "x": 0, "y": 172, "w": 68, "h": 50, "fill": "#d94e34", "stroke": "#1b3a2d", "strokeWidth": 4 },
+          { "type": "rect", "part": "head", "x": 0, "y": 160, "w": 48, "h": 22, "fill": "#f8f4ea", "stroke": "#1b3a2d", "strokeWidth": 2.5 },
+          { "type": "circle", "part": "head", "x": -12, "y": 176, "r": 4.5, "fill": "#1b3a2d", "strokeWidth": 0 },
+          { "type": "circle", "part": "head", "x": 12, "y": 176, "r": 4.5, "fill": "#1b3a2d", "strokeWidth": 0 },
+          { "type": "circle", "part": "head", "x": 0, "y": 163, "r": 5, "fill": "#1b3a2d", "strokeWidth": 0 },
+          { "type": "rect", "part": "armR", "x": 36, "y": 102, "w": 14, "h": 52, "fill": "#d94e34", "stroke": "#1b3a2d", "strokeWidth": 3.5 }
+        ]
+      }
+    }
+  ],
+  "actions": [
+    { "char": "actor", "action": "walk", "from": 0, "to": 72, "toX": 0.46, "yaw": 90 },
+    { "char": "actor", "action": "wave", "from": 72, "to": 126, "yaw": 0 },
+    { "char": "actor", "action": "jump", "from": 126, "to": 176, "yaw": 45 },
+    { "char": "actor", "action": "look", "from": 176, "to": 216, "yaw": 45, "toYaw": 0 }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 72, "move": "truck", "focusChar": "actor", "motivation": "follow the walk across the hill" },
+      { "from": 72, "to": 126, "move": "pushIn", "amount": 0.16, "focusChar": "actor", "motivation": "frame the greeting" },
+      { "from": 126, "to": 176, "move": "pullOut", "amount": 0.10, "motivation": "open headroom for the jump" },
+      { "from": 176, "to": 240, "move": "pushIn", "amount": 0.08, "motivation": "settle into the end card" }
+    ]
+  },
+  "titles": [
+    { "text": "Morning on the hill.", "from": 4, "to": 58, "pos": "upper-third", "size": "h2" },
+    { "text": "Ready when you are.", "from": 78, "to": 120, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": [
+    { "id": "bench", "type": "sign", "lane": "main", "x": 0.74, "w": 0.13, "h": 0.10, "color": "#e6b333" }
+  ]
+}

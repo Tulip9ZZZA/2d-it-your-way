@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="18" y="18" width="220" height="220" rx="44" fill="#FFFFFF" stroke="none"/>
+  <!-- Rounded square frame with intentional open top-right corner -->
+  <path d="M168 18 L62 18 A44 44 0 0 0 18 62 L18 194 A44 44 0 0 0 62 238 L194 238 A44 44 0 0 0 238 194 L238 106"
+        fill="none" stroke="#171513" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Accent sun sitting in the open corner -->
+  <circle cx="212" cy="48" r="18" fill="#E05D38"/>
+  <g stroke="#171513" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Head -->
+    <ellipse cx="114" cy="76" rx="20" ry="24" fill="#FFFFFF" stroke-width="11.5"/>
+    <!-- Torso -->
+    <path d="M94 108 L134 108 L130 162 Q114 168 98 162 Z" fill="#FFFFFF" stroke-width="11.5"/>
+    <!-- Left arm relaxed on hip/side -->
+    <path d="M94 116 L76 142 L84 162" stroke-width="11.5"/>
+    <!-- Right arm waving boldly toward open corner -->
+    <path d="M134 116 L168 110 L182 76" stroke-width="11.5"/>
+    <!-- Legs planted firmly inside frame -->
+    <path d="M104 164 L96 212 L86 212" stroke-width="11.5"/>
+    <path d="M124 164 L136 212 L148 212" stroke-width="11.5"/>
+  </g>
+</svg>

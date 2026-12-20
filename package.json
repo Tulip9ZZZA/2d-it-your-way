@@ -1,0 +1,68 @@
+{
+  "name": "2d-it-your-way",
+  "version": "1.0.0-rc.2",
+  "description": "Agent-driven pure-2D framework: declarative scene spec in, deterministic MP4 out. Flat layered stage, 16-view 2D rig, 2D camera, 2D shadows. Bring your own style, brand, and characters.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tulip9ZZZA/2d-it-your-way"
+  },
+  "homepage": "https://github.com/Tulip9ZZZA/2d-it-your-way#readme",
+  "bugs": {
+    "url": "https://github.com/Tulip9ZZZA/2d-it-your-way/issues"
+  },
+  "keywords": [
+    "2d-animation",
+    "code-to-video",
+    "deterministic-video",
+    "canvas2d",
+    "skia",
+    "stickman",
+    "agent-driven",
+    "mp4"
+  ],
+  "files": [
+    "dist/**",
+    "presets/**",
+    "assets/fonts/**",
+    "assets/brand/**",
+    "tools/**",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "2diyw": "dist/cli.js"
+  },
+  "scripts": {
+    "prepare": "npm run build",
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node tools/run-tests.mjs",
+    "test:unit": "node tools/run-tests.mjs",
+    "license-scan": "node tools/license-scan.mjs",
+    "skills-lint": "node tools/skills-lint.mjs",
+    "text-lint": "node tools/text-lint.mjs",
+    "verify-sheet": "node tools/verify-sheet.mjs",
+    "deslop-check": "node dist/qa/deslop.js",
+    "gate": "node dist/qa/gate.js",
+    "gate:smoke": "node dist/qa/gate.js examples/01-hello-stickman/scene.json --frames 0,12,24",
+    "regression": "node dist/qa/regression.js",
+    "critic-ab": "node tools/critic-ab.mjs",
+    "quickstart": "node dist/quickstart.js",
+    "render": "node dist/cli.js render",
+    "showcase": "node tools/render-showcase.mjs",
+    "ci": "npm run build && npm run verify-sheet && npm run license-scan && npm run skills-lint && npm run text-lint && npm test && npm run gate:smoke && npm run regression && npm run deslop-check -- examples/01-hello-stickman/scene.json examples/02-two-hands-explainer/scene.json examples/03-parallax-short/scene.json examples/04-turnaround/scene.json examples/05-custom-character/scene.json examples/06-vertical-short/scene.json"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  },
+  "allowScripts": {}
+}

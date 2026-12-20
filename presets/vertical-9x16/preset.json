@@ -1,0 +1,21 @@
+{
+  "name": "vertical-9x16",
+  "description": "9:16 vertical preset (1080x1920) with safe zones for YouTube Shorts, Instagram Reels, and TikTok.",
+  "film": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "step": 2
+  },
+  "safeZones": {
+    "top": 0.14,
+    "bottom": 0.20,
+    "left": 0.06,
+    "right": 0.14
+  },
+  "defaults": {
+    "laneBaselineY": 0.78,
+    "characterHeightFrac": 0.44,
+    "titlePos": "upper-third"
+  }
+}

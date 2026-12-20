@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="18" y="18" width="220" height="220" rx="44" fill="#FFFFFF" stroke="#171513" stroke-width="14"/>
+  <line x1="50" y1="208" x2="206" y2="208" stroke="#E05D38" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="#171513" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Head leaning slightly forward -->
+    <ellipse cx="132" cy="72" rx="18" ry="22" fill="#FFFFFF" stroke-width="11"/>
+    <!-- Torso with forward lean -->
+    <path d="M116 102 L144 104 L136 152 Q122 156 110 150 Z" fill="#FFFFFF" stroke-width="11"/>
+    <!-- Back arm swinging behind -->
+    <path d="M116 112 L90 132 L78 148" stroke-width="10.5"/>
+    <!-- Front arm swinging forward -->
+    <path d="M140 112 L164 132 L180 120" stroke-width="11"/>
+    <!-- Back leg pushing off -->
+    <path d="M116 152 L96 180 L80 202" stroke-width="11"/>
+    <!-- Front leg striding forward -->
+    <path d="M132 152 L152 178 L166 203 L178 203" stroke-width="11"/>
+  </g>
+</svg>

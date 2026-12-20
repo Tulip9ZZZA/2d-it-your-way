@@ -1,0 +1,17 @@
+{
+  "toolchain": "napi-rs/canvas (Skia) + Inter OFL",
+  "updated": "2026-12-20",
+  "targets": {
+    "test/golden/mini-spec.json": {
+      "0": "dd63f3db2f86489e",
+      "13": "a33536acf9f2b3c4",
+      "31": "caae89165f7f7d4b"
+    },
+    "examples/01-hello-stickman/scene.json": {
+      "0": "a8c518629abe6207",
+      "30": "53628d78f2cce1dd",
+      "90": "08bf005101be4cf4",
+      "125": "e3ac41a50d181122"
+    }
+  }
+}

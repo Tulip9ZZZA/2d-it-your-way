@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "film": { "width": 1080, "height": 1920, "fps": 24, "step": 2, "durationFrames": 120 },
+  "style": { "pack": "stock-ink" },
+  "brand": { "endCard": true, "name": "Morning Walk", "logoText": "Short #06" },
+  "stage": {
+    "backdrop": { "type": "gradient", "top": "#efe9dc", "bottom": "#f4efe6", "paperGrain": 0.14 },
+    "layers": [
+      { "id": "sky", "parallax": 0.08, "elements": [
+        { "type": "circle", "x": 0.78, "y": 0.28, "w": 0.14, "color": "#e05d38" }
+      ]},
+      { "id": "hills", "parallax": 0.30, "elements": [
+        { "type": "hill", "x": 0.35, "y": 0.78, "w": 1.10, "h": 0.08, "color": "#ddd5c2" },
+        { "type": "hill", "x": 0.85, "y": 0.78, "w": 0.90, "h": 0.10, "color": "#d3c9b2" }
+      ]}
+    ],
+    "lanes": [ { "id": "near", "baselineY": 0.78, "scale": 1.0 } ]
+  },
+  "characters": [
+    { "id": "hero", "rig": "stickman", "lane": "near", "x": 0.25, "facing": 1, "heightFrac": 0.42 }
+  ],
+  "actions": [
+    { "char": "hero", "action": "walk", "from": 0, "to": 48, "toX": 0.50, "view": "side" },
+    { "char": "hero", "action": "wave", "from": 48, "to": 96, "view": "front" }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 48, "move": "truck", "focusChar": "hero", "motivation": "follow hero into vertical center" },
+      { "from": 48, "to": 120, "move": "pushIn", "amount": 0.22, "focusChar": "hero", "motivation": "push in for vertical greeting" }
+    ]
+  },
+  "titles": [
+    { "text": "Step into frame.", "from": 10, "to": 88, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": []
+}

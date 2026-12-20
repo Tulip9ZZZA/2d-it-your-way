@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 240 },
+  "style": { "pack": "midnight-poster" },
+  "brand": { "endCard": true, "name": "Midnight Poster", "logoText": "After Hours" },
+  "stage": {
+    "backdrop": { "type": "flat", "color": "#141923", "paperGrain": 0.22 },
+    "layers": [
+      { "id": "sky-mark", "parallax": 0.12, "elements": [
+        { "type": "circle", "x": 0.72, "y": 0.22, "w": 0.09, "color": "#f5a623" }
+      ]},
+      { "id": "far-hills", "parallax": 0.25, "elements": [
+        { "type": "hill", "x": 0.28, "y": 0.86, "w": 0.78, "h": 0.16, "color": "#1d2636" },
+        { "type": "hill", "x": 0.82, "y": 0.86, "w": 0.72, "h": 0.12, "color": "#273347" }
+      ]}
+    ],
+    "lanes": [ { "id": "main", "baselineY": 0.86, "scale": 1.0 } ]
+  },
+  "characters": [
+    { "id": "actor", "rig": "stickman", "lane": "main", "x": 0.20, "facing": 1, "yaw": 90, "heightFrac": 0.54 }
+  ],
+  "actions": [
+    { "char": "actor", "action": "walk", "from": 0, "to": 72, "toX": 0.46, "yaw": 90 },
+    { "char": "actor", "action": "wave", "from": 72, "to": 126, "yaw": 0 },
+    { "char": "actor", "action": "jump", "from": 126, "to": 176, "yaw": 45 },
+    { "char": "actor", "action": "look", "from": 176, "to": 216, "yaw": 45, "toYaw": 0 }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 72, "move": "truck", "focusChar": "actor", "motivation": "follow the walk across the hill" },
+      { "from": 72, "to": 126, "move": "pushIn", "amount": 0.16, "focusChar": "actor", "motivation": "frame the greeting" },
+      { "from": 126, "to": 176, "move": "pullOut", "amount": 0.10, "motivation": "open headroom for the jump" },
+      { "from": 176, "to": 240, "move": "pushIn", "amount": 0.08, "motivation": "settle into the end card" }
+    ]
+  },
+  "titles": [
+    { "text": "Morning on the hill.", "from": 4, "to": 58, "pos": "upper-third", "size": "h2" },
+    { "text": "Ready when you are.", "from": 78, "to": 120, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": [
+    { "id": "bench", "type": "sign", "lane": "main", "x": 0.74, "w": 0.13, "h": 0.10, "color": "#242f42" }
+  ]
+}

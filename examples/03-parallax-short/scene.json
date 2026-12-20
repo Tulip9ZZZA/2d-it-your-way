@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 240 },
+  "style": { "pack": "blueprint" },
+  "brand": { "endCard": true, "name": "Night Crossing", "logoText": "Short #03" },
+  "stage": {
+    "backdrop": { "type": "flat", "color": "#173a67", "paperGrain": 0.08 },
+    "layers": [
+      { "id": "stars", "parallax": 0.04, "elements": [
+        { "type": "circle", "x": 0.62, "y": 0.14, "w": 0.012, "color": "#dbe7f3" },
+        { "type": "circle", "x": 0.76, "y": 0.22, "w": 0.009, "color": "#dbe7f3" },
+        { "type": "circle", "x": 0.88, "y": 0.12, "w": 0.014, "color": "#ffd66b" },
+        { "type": "circle", "x": 0.18, "y": 0.30, "w": 0.010, "color": "#dbe7f3" }
+      ]},
+      { "id": "ridge-far", "parallax": 0.25, "elements": [
+        { "type": "hill", "x": 0.30, "y": 0.72, "w": 0.80, "h": 0.16, "color": "#20477a" },
+        { "type": "hill", "x": 0.95, "y": 0.72, "w": 0.70, "h": 0.10, "color": "#1e4170" }
+      ]},
+      { "id": "ridge-mid", "parallax": 0.55, "elements": [
+        { "type": "hill", "x": 0.70, "y": 0.80, "w": 0.90, "h": 0.12, "color": "#27548f" }
+      ]},
+      { "id": "ground", "parallax": 1.0, "elements": [
+        { "type": "stripe", "x": 0.35, "y": 0.94, "w": 0.50, "color": "#2e5f9e" },
+        { "type": "stripe", "x": 0.85, "y": 0.97, "w": 0.30, "color": "#2e5f9e" }
+      ]}
+    ],
+    "lanes": [ { "id": "walk", "baselineY": 0.86, "scale": 1.0 } ]
+  },
+  "characters": [
+    { "id": "walker", "rig": "stickman", "lane": "walk", "x": 0.16, "facing": 1, "heightFrac": 0.56, "color": "#dbe7f3" }
+  ],
+  "actions": [
+    { "char": "walker", "action": "walk", "from": 0, "to": 136, "toX": 0.56, "view": "side" },
+    { "char": "walker", "action": "look", "from": 136, "to": 168, "view": "threeQuarter" },
+    { "char": "walker", "action": "run", "from": 168, "to": 216, "toX": 0.90, "view": "side" }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 136, "move": "truck", "focusChar": "walker", "motivation": "track the walk across the night ridge" },
+      { "from": 136, "to": 170, "move": "pushIn", "amount": 0.42, "focusChar": "walker", "motivation": "push in as the traveler scans the horizon" },
+      { "from": 170, "to": 240, "move": "truck", "focusChar": "walker", "motivation": "chase the sprint out of frame" }
+    ]
+  },
+  "titles": [
+    { "text": "Past the last ridge.", "from": 8, "to": 72, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": []
+}

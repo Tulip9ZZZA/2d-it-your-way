@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "film": { "width": 1280, "height": 720, "fps": 24, "step": 2, "durationFrames": 204 },
+  "style": { "pack": "stock-ink" },
+  "brand": { "endCard": true, "name": "Full Circle", "logoText": "Short #04" },
+  "stage": {
+    "backdrop": { "type": "flat", "color": "#f4efe6", "paperGrain": 0.12 },
+    "layers": [
+      { "id": "mark", "parallax": 0.1, "elements": [
+        { "type": "circle", "x": 0.82, "y": 0.22, "w": 0.08, "color": "#e05d38" }
+      ]}
+    ],
+    "lanes": [ { "id": "center", "baselineY": 0.86, "scale": 1.0 } ]
+  },
+  "characters": [
+    { "id": "actor", "rig": "stickman", "lane": "center", "x": 0.50, "facing": 1, "yaw": 0, "heightFrac": 0.64 }
+  ],
+  "actions": [
+    { "char": "actor", "action": "look", "from": 0, "to": 96, "yaw": 0, "toYaw": 360 },
+    { "char": "actor", "action": "wave", "from": 96, "to": 138, "yaw": 45 },
+    { "char": "actor", "action": "look", "from": 138, "to": 180, "yaw": 45, "toYaw": 135 }
+  ],
+  "camera": {
+    "shots": [
+      { "from": 0, "to": 96, "move": "pushIn", "amount": 0.10, "motivation": "hold full-body framing through all 16 turnaround angles" },
+      { "from": 96, "to": 138, "move": "pushIn", "amount": 0.38, "motivation": "close-up on head, collar, and hand gesture with clean headroom" },
+      { "from": 138, "to": 180, "move": "tilt", "amount": -0.15, "motivation": "drop down to inspect shoe silhouettes and ground contact" },
+      { "from": 180, "to": 204, "move": "static", "motivation": "hold for end card" }
+    ]
+  },
+  "titles": [
+    { "text": "Every angle, drawn flat.", "from": 4, "to": 54, "pos": "upper-third", "size": "h2" }
+  ],
+  "props": []
+}
