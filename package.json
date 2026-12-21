@@ -55,6 +55,7 @@
     "quickstart": "node dist/quickstart.js",
     "render": "node dist/cli.js render",
     "showcase": "node tools/render-showcase.mjs",
+    "showcase:16view": "node tools/render-showcase-16view.mjs",
     "ci": "npm run build && npm run verify-sheet && npm run license-scan && npm run skills-lint && npm run text-lint && npm test && npm run gate:smoke && npm run regression && npm run deslop-check -- examples/01-hello-stickman/scene.json examples/02-two-hands-explainer/scene.json examples/03-parallax-short/scene.json examples/04-turnaround/scene.json examples/05-custom-character/scene.json examples/06-vertical-short/scene.json"
   },
   "dependencies": {

@@ -37,13 +37,19 @@ npm run build
 npm run quickstart
 ```
 
-That builds the project and renders a short MP4 to `out/quickstart.mp4`. To render any example scene directly:
+That builds the project and renders a short MP4 to `out/hello.mp4`. To render any example scene directly (writes `scene.mp4` next to the JSON):
 
 ```bash
 npm run render -- examples/01-hello-stickman/scene.json
 ```
 
-To re-render all three comparison films, GIFs, and the contact strip in `assets/showcase/`:
+To re-render the three 16-view showcase films, GIFs, and contact strip shown above into `out/showcase-16view/` (pure Node + Skia, no browser):
+
+```bash
+npm run showcase:16view
+```
+
+To render the JSON-only `docs/own-it.md` walkthrough examples (`midnight-poster` and `Kestrel Press`):
 
 ```bash
 npm run showcase
@@ -82,7 +88,7 @@ Set `"endCard": false` to omit the end card completely. Step-by-step instruction
 2. `src/camera/camera2d.ts` computes four numbers per frame (`x`, `y`, log-space `zoom`, `roll`) at full frame rate.
 3. `src/rig/stickman.ts` and `src/film/custom-rig.ts` solve 2D poses and two-bone IK on twos (12 art fps inside 24 fps video).
 4. `src/film/compose.ts` emits a deterministic draw list for backdrop, parallax layers, ground line, shadows, characters, titles, and end card.
-5. `src/render/skia.ts` rasterizes each frame via `@napi-rs/canvas` and pipes raw frames to `ffmpeg` for H.264 MP4 output.
+5. `src/render/napi.ts` rasterizes each frame via `@napi-rs/canvas` and `src/host/encode.ts` pipes raw frames to `ffmpeg` for H.264 MP4 output.
 
 ## What it is not (yet)
 
@@ -94,7 +100,7 @@ Set `"endCard": false` to omit the end card completely. Step-by-step instruction
 
 ## Agent and skills
 
-The `skills/` folder ships agent-ready workflow instructions (`2d-it-your-way`, `scene-author`, `style-pack-author`, `deslop-reviewer`) validated by `npm run skills-lint`. Point your coding agent at `skills/` and `examples/` to author new scenes, style packs, or custom rigs without editing `src/`.
+The `skills/` folder ships 11 agent-ready workflow instructions (`scene-director`, `style-pack-builder`, `character-builder`, `rigging`, `storyboard`, `cinematography-camera`, `2d-parallax-depth`, `deslop-video`, `render-qa`, `license-guard`, `self-improve`) validated by `npm run skills-lint`. Point your coding agent at `skills/` and `examples/` to author new scenes, style packs, or custom rigs without editing `src/`.
 
 ## Contributing, license, and credit
 
