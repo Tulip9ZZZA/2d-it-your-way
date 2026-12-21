@@ -12,10 +12,10 @@ This is a small workbench for making your own 2D video tools. It ships a quiet f
 
 All three clips below run the exact same 10-second script, camera moves, and action timing (240 frames, 1280x720, 24 fps on twos). Zero files inside `src/` changed between them.
 
-| Stock (`stock-ink`) | Your style (`midnight-poster`) | Your brand and character (`Kestrel Press`) |
+| Stock (`stock-ink`) | Custom character (`Sickfiber: The Nerd`) | Custom style (`Pastel White Stickman`) |
 | :---: | :---: | :---: |
-| [![Stock clip](assets/showcase/01-stock.gif)](assets/showcase/01-stock.mp4) | [![Midnight Poster clip](assets/showcase/02-your-style.gif)](assets/showcase/02-your-style.mp4) | [![Kestrel Press clip](assets/showcase/03-your-brand.gif)](assets/showcase/03-your-brand.mp4) |
-| Baseline (`43` JSON lines) | `+13` new, `7` changed JSON lines, `0` lines in `src/` | `+12` new, `36` changed JSON lines, `0` lines in `src/` |
+| [![Stock Ink clip](assets/showcase/01-stock.gif)](assets/showcase/01-stock.mp4) | [![Sickfiber: The Nerd clip](assets/showcase/02-your-style.gif)](assets/showcase/02-your-style.mp4) | [![Pastel White Stickman clip](assets/showcase/03-your-brand.gif)](assets/showcase/03-your-brand.mp4) |
+| 16-view SVG stickman baseline | 16-view illustrated SVG character & city backdrop | Pastel gradient palette & shaded 16-view rig |
 
 Click any preview above to open its full MP4, or read the full walkthrough in [docs/own-it.md](docs/own-it.md).
 
